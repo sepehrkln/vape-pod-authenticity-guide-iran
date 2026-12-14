@@ -19,3 +19,11 @@
 
 ---
 تدوین و انتشار توسط [بازرگانی دیکا](https://bazarganidika.com/) — واردکننده و پخش مستقیم عمده در سراسر ایران.
+
+---
+
+## ابزارهای رایگان همکاران و پخش عمده کلان‌شهرها (آپدیت ۱۴۰۵)
+
+- **[ماشین‌حساب سود و چیدمان بار مغازه ویپ و پاد](https://bazarganidika.com/profit-calculator/)** — محاسبه تعداد باکس و سود خالص بر اساس بودجه
+- **[مرکز یکپارچه استعلام اصالت ۱۴ برند اورجینال](https://bazarganidika.com/verify-original/)** — لینک مستقیم استعلام کد اسکرچ وزول، الف‌بار، لاست‌مری، نستی، یوول، گیک‌ویپ و ویپرسو
+- **[پخش عمده ویپ و پاد تهران](https://bazarganidika.com/tehran-wholesale/)** | **[مشهد](https://bazarganidika.com/mashhad-wholesale/)** | **[اصفهان](https://bazarganidika.com/isfahan-wholesale/)** | **[شیراز](https://bazarganidika.com/shiraz-wholesale/)** | **[تبریز](https://bazarganidika.com/tabriz-wholesale/)**
